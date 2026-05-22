@@ -1,0 +1,3 @@
+display_name: Cowork Plugin Management
+short_description: Create, customize, and manage plugins tailored to your organization's tools and workflows. Configure MCP servers, adjust
+default_prompt: Use the Cowork Plugin Management skill to help with this workflow.

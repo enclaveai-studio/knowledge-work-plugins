@@ -1,0 +1,3 @@
+display_name: Human Resources
+short_description: Streamline people operations — recruiting, onboarding, performance reviews, compensation analysis, and policy guidance. 
+default_prompt: Use the Human Resources skill to help with this workflow.

@@ -1,0 +1,3 @@
+display_name: Pdf Viewer
+short_description: View, annotate, and sign PDFs in a live interactive viewer. Mark up contracts, fill forms with visual feedback, stamp ap
+default_prompt: Use the Pdf Viewer skill to help with this workflow.

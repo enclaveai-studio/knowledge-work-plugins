@@ -1,0 +1,3 @@
+display_name: Bio Research
+short_description: Connect to preclinical research tools and databases (literature search, genomics analysis, target prioritization) to acc
+default_prompt: Use the Bio Research skill to help with this workflow.

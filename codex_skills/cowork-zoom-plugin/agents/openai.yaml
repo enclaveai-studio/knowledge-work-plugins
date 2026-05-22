@@ -1,0 +1,3 @@
+display_name: Zoom Plugin
+short_description: Claude plugin for planning, building, and debugging Zoom integrations across REST APIs, SDKs, webhooks, bots, and MCP wo
+default_prompt: Use the Zoom Plugin skill to help with this workflow.

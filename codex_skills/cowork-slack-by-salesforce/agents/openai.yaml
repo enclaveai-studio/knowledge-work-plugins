@@ -1,0 +1,3 @@
+display_name: Slack By Salesforce
+short_description: Official Slack MCP server for interactive and collaborative workflows. Surface insights, draft messages, and engage team
+default_prompt: Use the Slack By Salesforce skill to help with this workflow.
